@@ -1,0 +1,123 @@
+{
+  "titulo": "Derecho Básico de Aprendizaje Grado Sexto",
+  "DBA": [
+    {
+      "numero": 1,
+      "enunciado": "Interpreta los números enteros y racionales (en sus representaciones de fracción y de decimal) con sus operaciones, en diferentes contextos...",
+      "evidencias": [
+        "Resuelve problemas con cantidades positivas y negativas.",
+        "Propone estrategias para resolver problemas con números enteros y racionales.",
+        "Representa números en la recta numérica.",
+        "Justifica cálculos numéricos en contextos reales."
+      ]
+    },
+    {
+      "numero": 2,
+      "enunciado": "Utiliza las propiedades de los números enteros y racionales y las propiedades de sus operaciones para proponer estrategias...",
+      "evidencias": 
+      [
+        "Propone procedimientos para operar con números enteros y racionales.",
+        "Argumenta relaciones y características en conjuntos numéricos."
+      ]
+    },
+    {
+      "numero": 3,
+      "enunciado": "Reconoce y establece diferentes relaciones (orden y equivalencia) entre elementos de diversos dominios numéricos...",
+      "evidencias": 
+      [
+        "Determina criterios de comparación.",
+        "Representa números en la recta numérica.",
+        "Resuelve ecuaciones lineales."
+      ]
+    },
+    {
+      "numero": 4,
+      "enunciado": "Utiliza y explica diferentes estrategias (desarrollo de la forma o plantillas) e instrumentos para la construcción de figuras...",
+      "evidencias": 
+      [
+        "Construye plantillas para cuerpos geométricos.",
+        "Selecciona plantillas según forma y medidas.",
+        "Usa regla y compás para dibujar cuerpos geométricos."
+      ]
+    },
+    {
+      "numero": 5,
+      "enunciado": "Propone y desarrolla estrategias de estimación, medición y cálculo de diferentes cantidades...",
+      "evidencias": [
+        "Decide sobre la pertinencia de la estimación.",
+        "Estima medidas con referentes previos.",
+        "Determina instrumentos adecuados según la situación."
+      ]
+    },
+    {
+      "numero": 6,
+      "enunciado": "Representa y construye formas bidimensionales y tridimensionales con el apoyo en instrumentos de medida apropiados.",
+      "evidencias": [
+        "Diferencia propiedades geométricas.",
+        "Identifica elementos de figuras y cuerpos.",
+        "Describe congruencias y semejanzas.",
+        "Construye cuerpos geométricos con instrumentos adecuados."
+      ]
+    },
+    {
+      "numero": 7,
+      "enunciado": "Reconoce el plano cartesiano como un sistema bidimensional que permite ubicar puntos como sistema de referencia gráfico o geográfico.",
+      "evidencias": [
+        "Localiza y representa posiciones en el plano cartesiano.",
+        "Interpreta semejanza de figuras al realizar transformaciones."
+      ]
+    },
+    {
+      "numero": 8,
+      "enunciado": "Identifica y analiza propiedades de covariación directa e inversa entre variables...",
+      "evidencias": 
+      [
+        "Propone patrones de comportamiento numérico.",
+        "Organiza información en tablas y gráficas.",
+        "Resuelve problemas con números desconocidos."
+      ]
+    },
+    {
+      "numero": 9,
+      "enunciado": "Opera sobre números desconocidos y encuentra las operaciones apropiadas al contexto para resolver problemas.",
+      "evidencias": 
+      [
+        "Utiliza operaciones e inversas en problemas numéricos.",
+        "Organiza información en tablas y gráficas.",
+        "Resuelve ecuaciones con operaciones combinadas."
+      ]
+    },
+    {
+      "numero": 10,
+      "enunciado": "Interpreta información estadística presentada en diversas fuentes...",
+      "evidencias": 
+      [
+        "Lee y extrae información estadística.",
+        "Plantea preguntas para contrastar datos.",
+        "Organiza y representa datos gráficamente.",
+        "Escribe informes que analizan y comparan información."
+      ]
+    },
+    {
+      "numero": 11,
+      "enunciado": "Compara características compartidas por dos o más poblaciones...",
+      "evidencias": 
+      [
+        "Comprende diferencia entre muestra y población.",
+        "Interpreta gráficos usando medidas de tendencia central y rango.",
+        "Compara características entre grupos."
+      ]
+    },
+    {
+      "numero": 12,
+      "enunciado": "Compara las frecuencias esperadas con las frecuencias observadas en experimentos aleatorios sencillos.",
+      "evidencias": 
+      [
+        "Enumera resultados posibles de un experimento.",
+        "Registra resultados en tablas y gráficos.",
+        "Asigna probabilidad según frecuencia relativa.",
+        "Compara resultados experimentales con predicciones."
+      ]
+    }
+  ]
+}
